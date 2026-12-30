@@ -1,4 +1,4 @@
-Rootfs SHASUM: f2bfe691e36f2b7b121320009a1955fe120c655dda7ba67b3858b7131feaafea
+Rootfs SHASUM: 7a1b928f8f584d3ae8f9741c484353fb09cecef9de17c71b9b5902db7f713dfb
 
 Desired=Unknown/Install/Remove/Purge/Hold
 | Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
@@ -154,7 +154,7 @@ ii  libcodec2-1.0:amd64               1.0.1-3                                 am
 ii  libcom-err2:amd64                 1.46.5-2ubuntu1.2                       amd64        common error description library
 ii  libcrypt-dev:amd64                1:4.4.27-1                              amd64        libcrypt development files
 ii  libcrypt1:amd64                   1:4.4.27-1                              amd64        libcrypt shared library
-ii  libcryptsetup12:amd64             2:2.4.3-1ubuntu1.3                      amd64        disk encryption support - shared library
+ii  libcryptsetup12:amd64             2:2.4.3-1ubuntu1.5                      amd64        disk encryption support - shared library
 ii  libctf-nobfd0:amd64               2.38-4ubuntu2.14                        amd64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:amd64                     2.38-4ubuntu2.14                        amd64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcurl3-gnutls:amd64             7.81.0-1ubuntu1.33                      amd64        easy-to-use client-side URL transfer library (GnuTLS flavour)
@@ -429,8 +429,8 @@ ii  libsoxr0:amd64                    0.1.3-4build2                           am
 ii  libspeex1:amd64                   1.2~rc1.2-1.1ubuntu3.1                  amd64        The Speex codec runtime library
 ii  libsqlite0                        2.8.17-15fakesync1build1                amd64        SQLite 2 shared library
 ii  libsqlite0-dev                    2.8.17-15fakesync1build1                amd64        SQLite 2 development files
-ii  libsqlite3-0:amd64                3.37.2-2ubuntu0.10                      amd64        SQLite 3 shared library
-ii  libsqlite3-dev:amd64              3.37.2-2ubuntu0.10                      amd64        SQLite 3 development files
+ii  libsqlite3-0:amd64                3.37.2-2ubuntu0.13                      amd64        SQLite 3 shared library
+ii  libsqlite3-dev:amd64              3.37.2-2ubuntu0.13                      amd64        SQLite 3 development files
 ii  libss2:amd64                      1.46.5-2ubuntu1.2                       amd64        command-line interface parsing library
 ii  libssh-4:amd64                    0.9.6-2ubuntu0.22.04.9                  amd64        tiny C SSH library (OpenSSL flavor)
 ii  libssl-dev:amd64                  3.0.2-0ubuntu1.31                       amd64        Secure Sockets Layer toolkit - development files
